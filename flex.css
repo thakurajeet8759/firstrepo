@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  width: 600px;
+  border: 2px solid black;
+}
+
+.box {
+  border: 5px solid red;
+  padding: 20px;
+}
+.box1 {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 100px;
+}
+.box2 {
+  flex-grow: 2;
+  flex-shrink: 5;
+  flex-basis: 100px;
+}
+.box3 {
+  flex-grow: 100;
+  flex-shrink: 10;
+  flex-basis: 100px;
+}
